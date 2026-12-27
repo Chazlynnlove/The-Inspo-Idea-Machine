@@ -3,6 +3,5 @@ const create [
     "A song ",
     "A game",
     "A drawing ",
-    "A website ".
-    ""
+    "A website "
 ]
