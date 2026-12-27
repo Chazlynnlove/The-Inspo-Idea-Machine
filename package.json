@@ -1,7 +1,6 @@
 {
   "devDependencies": {
-    "nodemon": "^3.1.14",
-    "ts-node": "^10.9.2",
-    "typescript": "^7.1.2"
+    "@types/axios": "^0.9.36",
+    "@types/cheerio": "^0.22.35"
   }
 }
