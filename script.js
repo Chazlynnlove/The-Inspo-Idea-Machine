@@ -32,7 +32,7 @@ function randomList(min, max){
 
 function pickNumFromList(){
     const pick = randomList(1, 5)
-    x.textContent = x[pick];
-    y.textContent = y[pick];
-    z.textContent = z[pick]
+    x.textContent = create[pick];
+    y.textContent = Hobbies[pick];
+    z.textContent = Stack[pick]
 }
