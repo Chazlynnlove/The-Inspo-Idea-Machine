@@ -1,6 +1,6 @@
-const x = documentGetElementByID("create")
-const y = documentGetElementByID("hobbies")
-const z = documentGetElementByID("stack")
+const x = documentgetElementByID("create")
+const y = documentgetElementByID("hobbies")
+const z = documentgetElementByID("stack")
 
 const create = [
     "Bot ",
@@ -26,11 +26,11 @@ const Stack = [
     "Dart"
 ]
 
-func randomList(min, max){
+function randomList(min, max){
     return Math.random() * (max - min) + min;
 }
 
-func pickNumFromList(){
+function pickNumFromList(){
     created = randomList(1, 5)
     Hobby = randomList(1, 5)
     Stacked = randomList(1, 5)
