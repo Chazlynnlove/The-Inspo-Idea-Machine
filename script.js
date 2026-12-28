@@ -31,10 +31,8 @@ function randomList(min, max){
 }
 
 function pickNumFromList(){
-    created = randomList(1, 5)
-    Hobby = randomList(1, 5)
-    Stacked = randomList(1, 5)
-    x.textContent = x[created];
-    y.textContent = y[Hobby];
-    z.textContent = z[Stacked]
+    const pick = randomList(1, 5)
+    x.textContent = x[pick];
+    y.textContent = y[pick];
+    z.textContent = z[pick]
 }
