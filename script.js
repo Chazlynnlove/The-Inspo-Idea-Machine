@@ -25,3 +25,10 @@ const Stack [
 func randomList(min, max){
     return Math.random() * (max - min) + min;
 }
+
+func pickNumFromList(){
+    created = randomList(1, 5)
+    Hobby = randomList(1, 5)
+    Stacked = randomList(1, 5)
+    
+}
