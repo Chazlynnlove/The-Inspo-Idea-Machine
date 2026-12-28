@@ -21,3 +21,7 @@ const Stack [
     "Node.js",
     "Dart"
 ]
+
+func randomList(min, max){
+    return Math.random() * (max - min) + min;
+}
