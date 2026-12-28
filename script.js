@@ -1,3 +1,7 @@
+const x = documentGetElementByID("create")
+const x = documentGetElementByID("hobbies")
+const x = documentGetElementByID("stack")
+
 const create [
     "Bot ",
     "Song ",
@@ -30,5 +34,5 @@ func pickNumFromList(){
     created = randomList(1, 5)
     Hobby = randomList(1, 5)
     Stacked = randomList(1, 5)
-    
+
 }
