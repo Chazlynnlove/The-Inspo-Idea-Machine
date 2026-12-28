@@ -1,9 +1,9 @@
 const create [
-    "A bot ",
-    "A song ",
-    "A game",
-    "A drawing ",
-    "A website "
+    "Bot ",
+    "Song ",
+    "Game",
+    "Drawing ",
+    "Website "
 ]
 
 const create [
