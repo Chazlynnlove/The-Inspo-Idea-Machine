@@ -34,5 +34,6 @@ func pickNumFromList(){
     created = randomList(1, 5)
     Hobby = randomList(1, 5)
     Stacked = randomList(1, 5)
+    message.textContent = messages[pick];
 
 }
