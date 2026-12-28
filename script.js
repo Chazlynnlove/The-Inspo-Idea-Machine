@@ -1,6 +1,6 @@
-const x = document.getElementByID("create")
-const y = document.getElementByID("hobbies")
-const z = document.getElementByID("stack")
+const x = document.getElementById("create")
+const y = document.getElementById("hobbies")
+const z = document.getElementById("stack")
 
 const create = [
     "Bot ",

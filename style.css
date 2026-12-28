@@ -18,5 +18,5 @@ p {
 
 .scroll {
     display: flex;
-    gap = 16px;
+    gap: 16px;
 }
