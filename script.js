@@ -1,8 +1,8 @@
 const x = documentGetElementByID("create")
-const x = documentGetElementByID("hobbies")
-const x = documentGetElementByID("stack")
+const y = documentGetElementByID("hobbies")
+const z = documentGetElementByID("stack")
 
-const create [
+const create = [
     "Bot ",
     "Song ",
     "Game",
@@ -10,7 +10,7 @@ const create [
     "Website "
 ]
 
-const Hobbies [
+const Hobbies = [
     "Playing Dress Up",
     "Fox",
     "Yourself",
@@ -18,7 +18,7 @@ const Hobbies [
     "The Best Day Of Your Life "
 ]
 
-const Stack [
+const Stack = [
     "HTML, CSS, Javascript",
     "Ruby",
     "Python",
