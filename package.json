@@ -1,6 +1,0 @@
-{
-  "devDependencies": {
-    "@types/axios": "^0.9.36",
-    "@types/cheerio": "^0.22.35"
-  }
-}
