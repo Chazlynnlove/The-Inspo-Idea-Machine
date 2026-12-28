@@ -14,10 +14,10 @@ const Hobbies [
     "The Best Day Of Your Life "
 ]
 
-const Hobbies [
-    "Playing Dress Up",
-    "Fox",
-    "Yourself",
-    "Heartbreak",
+const Stack [
+    "HTML, CSS, Javascript",
+    "Muse",
+    "Godot",
+    "Node.js",
     "The Best Day Of Your Life "
 ]
