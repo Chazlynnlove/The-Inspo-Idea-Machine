@@ -16,8 +16,8 @@ const Hobbies [
 
 const Stack [
     "HTML, CSS, Javascript",
-    "Muse",
-    "Godot",
+    "Ruby",
+    "Python",
     "Node.js",
-    "The Best Day Of Your Life "
+    "Dart"
 ]
