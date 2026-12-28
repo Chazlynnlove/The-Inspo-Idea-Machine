@@ -7,8 +7,8 @@ const create [
 ]
 
 const create [
-    "A bot ",
-    "A song ",
+    " ",
+    "fox ",
     "A game",
     "A drawing ",
     "A website "
