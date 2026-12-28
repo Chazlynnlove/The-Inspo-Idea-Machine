@@ -26,10 +26,9 @@ const Stack = [
     "Dart"
 ]
 
-function randomList(min, max){
-    return Math.floor(Math.random() * (max - min - 1)) + min;
+function randomList(min, max) {
+    return Math.floor(Math.random() * (max - min + 1)) + min;
 }
-
 function pickNumFromList(){
     const pickx = randomList(0, 4)
     const picky = randomList(0, 4)
