@@ -11,7 +11,7 @@ const create = [
 ]
 
 const Hobbies = [
-    "Playing Dress Up",
+    "Dressing Up",
     "Fox",
     "Yourself",
     "Heartbreak",
@@ -31,8 +31,10 @@ function randomList(min, max){
 }
 
 function pickNumFromList(){
-    const pick = randomList(1, 5)
-    x.textContent = create[pick];
-    y.textContent = Hobbies[pick];
-    z.textContent = Stack[pick]
+    const pickx = randomList(0, 4)
+    const picky = randomList(0, 4)
+    const pickz = randomList(0, 4)
+    x.textContent = create[pickx];
+    y.textContent = Hobbies[picky];
+    z.textContent = Stack[pickz]
 }
