@@ -12,7 +12,7 @@ const create = [
 
 const Hobbies = [
     "Dressing Up",
-    "Fox",
+    "A Fox",
     "Yourself",
     "Heartbreak",
     "The Best Day Of Your Life "
