@@ -4,8 +4,9 @@
 body {
     background-color: purple;
     font-family: "Times  New Roman", serif;
-    display: flex;
+    min-height: 500px;
     border: 8px solid pink;
+    display: flex;
     justify-content: center;
     align-items: center;
 }
