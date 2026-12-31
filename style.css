@@ -1,13 +1,13 @@
-* {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
+
 
 
 body {
     background-color: purple;
     font-family: "Times  New Roman", serif;
+    display: flex;
+    border: 8px solid pink;
+    justify-content: center;
+    align-items: center;
 }
 
 h1 {
