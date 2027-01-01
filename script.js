@@ -41,7 +41,9 @@ function pickNumFromList(){
 }
 
 function copyToClipboard(){
-    xyz.select()
+    let copyGfGText = document.getElementById("IdOfTextToCopy");
+    copyGfGText.select();
     document.execCommand("copy");
-    document.getElementById("copy").innerHTML = "Copied the text: "+ xyz.value;
+    console.log(copyGfGText.value);
+}
 }
