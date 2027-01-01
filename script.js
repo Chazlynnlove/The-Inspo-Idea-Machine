@@ -37,12 +37,10 @@ function pickNumFromList(){
     x.textContent = create[pickx];
     y.textContent = Hobbies[picky];
     z.textContent = Stack[pickz];
-    xyz = "Make a " + create[pickx] + " About " + Hobbies[picky] + " In " + Stack[pickz]
 }
 
 function copyToClipboard(){
-    let xyz = document.getElementById("copier");
-    xyz.select();
-    document.execCommand("copy");
-    console.log(xyz.value);
+    const d = document.getElementById("copier");
+    const a = d.innerText
+    navigator.clipboard.writeText(a)
 }
