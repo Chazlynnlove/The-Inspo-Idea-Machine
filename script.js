@@ -44,6 +44,6 @@ function copyToClipboard(){
     let xyz = document.getElementById("copier");
     xyz.select();
     document.execCommand("copy");
-    console.log(copyGfGText.value);
+    console.log(xyz.value);
 }
 }
