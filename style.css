@@ -4,7 +4,7 @@
 body {
     background-color: #d8bfd8;
     font-family: "Times  New Roman", serif;
-    min-height: 200vh;
+    min-height: 100vh;
     border: 8px solid red;
     display: flex;
     justify-content: center;

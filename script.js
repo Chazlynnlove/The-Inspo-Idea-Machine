@@ -1,6 +1,7 @@
 const x = document.getElementById("create")
 const y = document.getElementById("hobbies")
 const z = document.getElementById("stack")
+var xyz = "nothing to copy yet"
 
 const create = [
     "Bot ",
@@ -35,5 +36,12 @@ function pickNumFromList(){
     const pickz = randomList(0, 4)
     x.textContent = create[pickx];
     y.textContent = Hobbies[picky];
-    z.textContent = Stack[pickz]
+    z.textContent = Stack[pickz];
+    xyz = "Make a" + create[pickx] + "About" + Hobbies[picky] + "In" + Stack[pickz]
+}
+
+function copyToClipboard(){
+    xyz.select()
+    document.execCommand("copy");
+    document.getElementById("copy").innerHTML = "Copied the text: "+ xyz.value;
 }
