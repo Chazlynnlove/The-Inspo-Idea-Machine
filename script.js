@@ -46,4 +46,3 @@ function copyToClipboard(){
     document.execCommand("copy");
     console.log(xyz.value);
 }
-}
