@@ -2,7 +2,7 @@
 
 
 body {
-    background-color: purple;
+    background-color: lightpurple;
     font-family: "Times  New Roman", serif;
     min-height: 500px;
     border: 8px solid pink;
@@ -18,7 +18,7 @@ h1 {
 }
 
 p {
-    color: gray;
+    color: darkgreen;
     font-size: 20px;
     line-height: 1.6;
 }
