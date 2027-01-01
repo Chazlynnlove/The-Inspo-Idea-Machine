@@ -37,7 +37,7 @@ function pickNumFromList(){
     x.textContent = create[pickx];
     y.textContent = Hobbies[picky];
     z.textContent = Stack[pickz];
-    xyz = "Make a" + create[pickx] + "About" + Hobbies[picky] + "In" + Stack[pickz]
+    xyz = "Make a " + create[pickx] + " About " + Hobbies[picky] + " In " + Stack[pickz]
 }
 
 function copyToClipboard(){
