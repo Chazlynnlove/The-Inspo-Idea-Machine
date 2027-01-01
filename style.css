@@ -5,7 +5,7 @@ body {
     background-color: lightpurple;
     font-family: "Times  New Roman", serif;
     min-height: 500px;
-    border: 8px solid pink;
+    border: 8px solid red;
     display: flex;
     justify-content: center;
     align-items: center;
